@@ -1,0 +1,14 @@
+{
+  "appName": "SaviIcons",
+  "spriteDownload": {
+    "enabled": true,
+    "allowAllStylesSprite": false,
+    "styles": {
+      "cute": {
+        "enabled": true,
+        "label": "Cute",
+        "filename": "saviicons-cute-sprite.svg"
+      }
+    }
+  }
+}
